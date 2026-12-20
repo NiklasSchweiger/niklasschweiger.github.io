@@ -1,17 +1,17 @@
 <div class="col mb-4">
   <div class="card h-100 hoverable">
-    <div class="row no-gutters">
+    <div class="row no-gutters align-items-center">
       {% if project.img %}
-        <div class="col-5 d-flex align-items-center justify-content-center p-3">
+        <div class="col-md-6 d-flex align-items-center justify-content-center p-2">
           <a
             href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}"
             style="width: 100%; height: auto; overflow: hidden; display: flex; align-items: center; justify-content: center;"
           >
-            {% include figure.liquid loading="eager" path=project.img alt="project thumbnail" class="img-fluid rounded" %}
+            {% include figure.liquid loading="eager" path=project.img alt="project thumbnail" class="img-fluid rounded w-100" %}
           </a>
         </div>
       {% endif %}
-      <div class="{% if project.img %}col-7{% else %}col-12{% endif %}">
+      <div class="{% if project.img %}col-md-6{% else %}col-12{% endif %}">
         <div class="card-body">
           <h4 class="card-title font-weight-bold" style="font-size: 1.25rem;">
             <a
