@@ -36,12 +36,17 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-caire",
           title: 'Caire',
-          description: "Award · Overcoming language barriers in healthcare with AI-powered reporting.Team: Enough Slices🥈 2nd Place at TUM.ai Makeathon (April 2023).Caire is an AI-powered assistant designed to automate medical reporting. Using real-time speech-to-text and a fine-tuned LLM, it extracts medically relevant information and generates structured reports.",
+          description: "Award · Overcoming language barriers in healthcare with AI-powered reporting.Team: Enough Slices🥈 2nd Place at TUM.ai Makeathon (April 2023).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/caire/";
+            },},{id: "projects-rescaling-ols-merged-adapters-to-improve-personalized-image-generation",
+          title: 'Rescaling OLS-Merged Adapters To Improve Personalized Image Generation',
+          description: "Preprint · Rescaling OLS-merged LoRA adapters for multi-subject image generation.Leander Girrbach, Niklas Schweiger, Zeynep AkataarXiv:2611.22969 (2026)📄 Download Paper",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ssr/";
             },},{id: "projects-trust-region-noise-search-trs",
           title: 'Trust-Region Noise Search (TRS)',
-          description: "Publication · Black-box alignment for diffusion and flow models.Niklas Schweiger, K. Ram, Daniel CremersAccepted to ECCV 2026. Also presented at ReALM-GEN Workshop, ICLR 2026.📄 Download PaperWe propose a simple trust-region based search algorithm (TRS) which treats the pre-trained generative and reward models as black boxes, only optimizing the source noise to achieve reward-agnostic alignment.",
+          description: "Publication · Black-box alignment for diffusion and flow models.Niklas Schweiger, K. Ram, Daniel CremersAccepted to ECCV 2026. Also presented at ReALM-GEN Workshop, ICLR 2026.📄 Download Paper",
           section: "Projects",handler: () => {
               window.location.href = "/projects/trs/";
             },},{id: "teachings-data-science-fundamentals",
